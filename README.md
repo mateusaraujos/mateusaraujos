@@ -3,6 +3,6 @@
 Sou desenvolvedor e graduado em Engenharia de Software.
 
 > [!NOTE]
-> *Estudando.*
+> *Estou trabalhando no [YChat](https://github.com/mateusaraujos/ychat "YChat"), um aplicativo de comunicação para Windows, desenvolvido em C17 com GTK 4.*
 
 ---
